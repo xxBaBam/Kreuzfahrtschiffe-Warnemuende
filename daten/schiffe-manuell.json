@@ -1,0 +1,14 @@
+{
+  "9796262": {"schiff": "Viking Jupiter", "passagiere": 930, "crew": 465, "quelle": "Viking-Ocean-Schwesterschiffe: 930 Gäste (Viking/cruisedeckplans.com), Crew 465 wie Schwesterschiff Viking Neptune"},
+  "9845910": {"schiff": "Viking Neptune", "passagiere": 930, "crew": 465, "quelle": "cruisedeckplans.com (930 Gäste max., 465 Crew); andere Quellen 470"},
+  "9845922": {"schiff": "Viking Saturn", "passagiere": 930, "crew": 465, "quelle": "930 Gäste in 465 Kabinen (jetsetterguide.com), Crew wie Schwesterschiff Viking Neptune"},
+  "9852432": {"schiff": "Viking Vela", "passagiere": 998, "crew": 465, "quelle": "Baird Maritime / cruiseinsider.com: 998 Gäste, 465 Crew"},
+  "9876957": {"schiff": "Vista", "passagiere": 1200, "crew": 800, "quelle": "Oceania Cruises: ca. 1.200 Gäste, 800 Crew"},
+  "9309497": {"schiff": "Marina", "passagiere": 1250, "crew": 800, "laenge": 239, "quelle": "Oceania Cruises: 1.250 Gäste, 800 Crew; Länge 239,3 m (cruiseline.co.uk)"},
+  "Marina": {"passagiere": 1250, "crew": 800, "laenge": 239, "quelle": "wie IMO 9309497 (Hafen meldet diesen Anlauf ohne IMO-Nummer)"},
+  "9814038": {"schiff": "Le Champlain", "passagiere": 184, "crew": 118, "quelle": "Ponant: 184 Gäste; Crew je nach Quelle 100–118, meistgenannt 118"},
+  "9877444": {"schiff": "Seven Seas Grandeur", "passagiere": 746, "crew": 548, "quelle": "Regent Seven Seas: 746 Gäste, 548 Crew"},
+  "9850460": {"schiff": "Scenic Eclipse II", "passagiere": 228, "quelle": "Scenic: 228 Gäste (200 in der Antarktis)"},
+  "9823687": {"schiff": "Evrima", "crew": 246, "quelle": "Virtuoso / Travel Weekly: 298 Gäste, 246 Crew"},
+  "9156474": {"schiff": "Regatta", "laenge": 181, "quelle": "Oceania Regatta: 181 m (cruisemapper.com, cruiseline.co.uk); Hafen meldet 0"}
+}
