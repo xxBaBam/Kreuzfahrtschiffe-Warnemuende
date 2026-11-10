@@ -29,6 +29,8 @@ import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import icsversion
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "daten"
 OUT = ROOT / "docs"
@@ -616,6 +618,8 @@ def main() -> int:
         save(MANUAL_FILE, {})
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "kreuzfahrt.ics").write_text(render_ics(calls, ships, manual), encoding="utf-8", newline="")
+    n = icsversion.stamp(OUT / "kreuzfahrt.ics", DATA / "ics-versionen.json")
+    print(f"{n} Anlaeufe mit neuer Version (damit Kalender-Apps Aenderungen uebernehmen)")
     (OUT / "index.html").write_text(render_page(calls, ships, manual, today), encoding="utf-8")
     return rc
 
