@@ -1734,12 +1734,12 @@
     "imo": "9172777",
     "laenge": "216",
     "liegeplatz": "P1-4",
-    "nach": "",
+    "nach": "Aarhus",
     "passagierwechsel": false,
     "reederei": "Ambassador Cruise Line",
     "schiff": "Ambition",
-    "von": "",
-    "zeit": ""
+    "von": "Kopenhagen",
+    "zeit": "07:00-20:00"
   },
   "20260919-9334868": {
     "datum": "2026-09-19",
@@ -2038,6 +2038,6 @@
     "reederei": "Saga Cruises",
     "schiff": "Spirit of Adventure",
     "von": "Oslo",
-    "zeit": "08:00-17:00"
+    "zeit": "08:00-21:00"
   }
 }

@@ -2279,19 +2279,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20260919-9172777@kreuzfahrt-warnemuende
-DTSTAMP:20261110T162828Z
-LAST-MODIFIED:20261110T162828Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20260919
-DTEND;VALUE=DATE:20260920
+DTSTAMP:20261216T153700Z
+LAST-MODIFIED:20261216T153700Z
+SEQUENCE:2
+DTSTART:20260919T050000Z
+DTEND:20260919T180000Z
 SUMMARY:🚢 Ambition – P1-4
 LOCATION:Passagierkai Warnemünde\, Liegeplätze P1–P4
 DESCRIPTION:Schiff: Ambition (Ambassador Cruise Line)\nLiegeplatz: P1-4\nL
- iegezeit: unbekannt\nRoute: ? → Warnemünde → ?\nPassagierwechsel: nei
- n\n\nLänge: 216 m\nPassagiere: 1.200\nCrew: 500\nGesamt: 1.700\n\nAngaben
-  ohne Gewähr. Anläufe: ROSTOCK PORT (rostock-port.de). Passagiere/Crew: 
- Wikidata/Wikipedia bzw. Schiffsdatenbanken.\nhttps://de.wikipedia.org/wiki
- /Ambition_(Schiff)
+ iegezeit: 07:00-20:00\nRoute: Kopenhagen → Warnemünde → Aarhus\nPassa
+ gierwechsel: nein\n\nLänge: 216 m\nPassagiere: 1.200\nCrew: 500\nGesamt: 
+ 1.700\n\nAngaben ohne Gewähr. Anläufe: ROSTOCK PORT (rostock-port.de). P
+ assagiere/Crew: Wikidata/Wikipedia bzw. Schiffsdatenbanken.\nhttps://de.wi
+ kipedia.org/wiki/Ambition_(Schiff)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2671,15 +2671,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261229-9818084@kreuzfahrt-warnemuende
-DTSTAMP:20261110T162828Z
-LAST-MODIFIED:20261110T162828Z
-SEQUENCE:1
+DTSTAMP:20261216T153700Z
+LAST-MODIFIED:20261216T153700Z
+SEQUENCE:2
 DTSTART:20261229T070000Z
-DTEND:20261229T160000Z
+DTEND:20261229T200000Z
 SUMMARY:🚢 Spirit of Adventure – P7
 LOCATION:Passagierkai Warnemünde\, Liegeplatz P7
 DESCRIPTION:Schiff: Spirit of Adventure (Saga Cruises)\nLiegeplatz: P7\nLi
- egezeit: 08:00-17:00\nRoute: Oslo → Warnemünde → Kiel\nPassagierwechs
+ egezeit: 08:00-21:00\nRoute: Oslo → Warnemünde → Kiel\nPassagierwechs
  el: nein\n\nLänge: 236 m\nPassagiere: 987\nCrew: 540\nGesamt: 1.527\n\nAn
  gaben ohne Gewähr. Anläufe: ROSTOCK PORT (rostock-port.de). Passagiere/C
  rew: Wikidata/Wikipedia bzw. Schiffsdatenbanken.\nhttps://de.wikipedia.org
