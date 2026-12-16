@@ -1268,16 +1268,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20260717-9187899@kreuzfahrt-warnemuende
-DTSTAMP:20261110T162828Z
-LAST-MODIFIED:20261110T162828Z
-SEQUENCE:1
+DTSTAMP:20261216T004229Z
+LAST-MODIFIED:20261216T004229Z
+SEQUENCE:2
 DTSTART:20260717T040000Z
 DTEND:20260718T200000Z
 SUMMARY:🚢 Sirena – P1-4
 LOCATION:Passagierkai Warnemünde\, Liegeplätze P1–P4
 DESCRIPTION:Schiff: Sirena (Oceania Cruises)\nLiegeplatz: P1-4\nLiegezeit:
   06:00-18. 22:00\nRoute: Kiel → Warnemünde → Rönne\nPassagierwechsel
- : nein\n\nLänge: 180 m\nPassagiere: 688\nCrew: 372\nGesamt: 1.060\n\nAnga
+ : nein\n\nLänge: 180 m\nPassagiere: 670\nCrew: 372\nGesamt: 1.042\n\nAnga
  ben ohne Gewähr. Anläufe: ROSTOCK PORT (rostock-port.de). Passagiere/Cre
  w: Wikidata/Wikipedia bzw. Schiffsdatenbanken.\nhttps://de.wikipedia.org/w
  iki/Sirena_(Schiff)
