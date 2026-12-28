@@ -4,10 +4,20 @@
     "passagiere": 400,
     "wikipedia": "https://de.wikipedia.org/wiki/Nordstjernen_(Schiff,_1956)"
   },
+  "8201480": {
+    "crew": 510,
+    "passagiere": 1260,
+    "wikipedia": "https://de.wikipedia.org/wiki/Artania"
+  },
   "8521232": {
     "crew": 678,
     "passagiere": 2020,
     "wikipedia": "https://de.wikipedia.org/wiki/Ambience_(Schiff)"
+  },
+  "8913162": {
+    "crew": 250,
+    "passagiere": 604,
+    "wikipedia": "https://de.wikipedia.org/wiki/Amadea_(Schiff,_1991)"
   },
   "9064126": {
     "crew": 345,
@@ -31,6 +41,11 @@
     "quelle_auto": "vesselfinder.com",
     "wikipedia": "https://de.wikipedia.org/wiki/Regatta_(Schiff)"
   },
+  "9169524": {
+    "crew": 860,
+    "passagiere": 1878,
+    "wikipedia": "https://de.wikipedia.org/wiki/Aurora_(Schiff,_2000)"
+  },
   "9172777": {
     "crew": 500,
     "passagiere": 1200,
@@ -40,6 +55,13 @@
     "crew": 372,
     "passagiere": 670,
     "wikipedia": "https://de.wikipedia.org/wiki/Sirena_(Schiff)"
+  },
+  "9188037": {
+    "crew": 647,
+    "laenge": 238,
+    "passagiere": 1380,
+    "quelle_auto": "vesselfinder.com",
+    "wikipedia": "https://de.wikipedia.org/wiki/Bolette_(Schiff,_2000)"
   },
   "9200940": {
     "crew": 408,
@@ -51,10 +73,31 @@
     "passagiere": 700,
     "wikipedia": "https://de.wikipedia.org/wiki/Seven_Seas_Mariner"
   },
+  "9210218": {
+    "crew": 408,
+    "laenge": 181,
+    "passagiere": 686,
+    "quelle_auto": "vesselfinder.com",
+    "wikipedia": "https://de.wikipedia.org/wiki/Azamara_Quest"
+  },
+  "9215490": {
+    "crew": 1200,
+    "laenge": 290,
+    "passagiere": 3142,
+    "quelle_auto": "vesselfinder.com",
+    "wikipedia": "https://de.wikipedia.org/wiki/Caribbean_Princess"
+  },
   "9218131": {
     "crew": 953,
     "passagiere": 2232,
     "wikipedia": "https://de.wikipedia.org/wiki/Norwegian_Sun"
+  },
+  "9221279": {
+    "crew": 842,
+    "laenge": 285,
+    "passagiere": 2388,
+    "quelle_auto": "vesselfinder.com",
+    "wikipedia": "https://de.wikipedia.org/wiki/Zuiderdam"
   },
   "9224726": {
     "crew": 961,
@@ -65,6 +108,23 @@
     "crew": 1068,
     "passagiere": 1952,
     "wikipedia": "https://de.wikipedia.org/wiki/Arcadia_(Schiff,_2005)"
+  },
+  "9237357": {
+    "crew": 930,
+    "passagiere": 2124,
+    "wikipedia": "https://de.wikipedia.org/wiki/Carnival_Miracle"
+  },
+  "9247144": {
+    "crew": 447,
+    "passagiere": 706,
+    "wikipedia": "https://de.wikipedia.org/wiki/Seven_Seas_Voyager"
+  },
+  "9304045": {
+    "crew": 1100,
+    "laenge": 294,
+    "passagiere": 2376,
+    "quelle_auto": "vesselfinder.com",
+    "wikipedia": "https://de.wikipedia.org/wiki/Norwegian_Jewel"
   },
   "9309497": {
     "crew": 800,
@@ -87,6 +147,11 @@
     "passagiere": 2518,
     "wikipedia": "https://de.wikipedia.org/wiki/MSC_Magnifica"
   },
+  "9404314": {
+    "crew": 1271,
+    "passagiere": 2850,
+    "wikipedia": "https://de.wikipedia.org/wiki/Celebrity_Eclipse"
+  },
   "9437866": {
     "crew": 378,
     "passagiere": 540,
@@ -96,6 +161,13 @@
     "crew": 611,
     "passagiere": 2500,
     "wikipedia": "https://de.wikipedia.org/wiki/AIDAmar"
+  },
+  "9584724": {
+    "crew": 1350,
+    "laenge": 330,
+    "passagiere": 3560,
+    "quelle_auto": "vesselfinder.com",
+    "wikipedia": "https://de.wikipedia.org/wiki/Regal_Princess_(Schiff,_2014)"
   },
   "9650420": {
     "crew": 550,
@@ -117,6 +189,18 @@
     "passagiere": 3660,
     "wikipedia": "https://de.wikipedia.org/wiki/Sky_Princess"
   },
+  "9802683": {
+    "crew": 540,
+    "passagiere": 987,
+    "wikipedia": "https://de.wikipedia.org/wiki/Spirit_of_Discovery"
+  },
+  "9807085": {
+    "crew": 552,
+    "laenge": 224,
+    "passagiere": 750,
+    "quelle_auto": "vesselfinder.com",
+    "wikipedia": "https://de.wikipedia.org/wiki/Seven_Seas_Splendor"
+  },
   "9814038": {
     "crew": 118,
     "passagiere": 184,
@@ -133,6 +217,11 @@
     "passagiere": 298,
     "quelle_auto": "vesselfinder.com, vacationstogo.com, cruisemapper.com, jetsetterguide.com",
     "wikipedia": "https://de.wikipedia.org/wiki/Evrima"
+  },
+  "9823986": {
+    "crew": 1388,
+    "passagiere": 3215,
+    "wikipedia": "https://de.wikipedia.org/wiki/Norwegian_Prima"
   },
   "9837470": {
     "crew": 1053,
