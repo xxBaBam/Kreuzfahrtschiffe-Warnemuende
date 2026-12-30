@@ -3,6 +3,7 @@ VERSION:2.0
 PRODID:-//kreuzfahrt-warnemuende//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
+NAME:Kreuzfahrtschiffe Warnemünde
 X-WR-CALNAME:Kreuzfahrtschiffe Warnemünde
 X-WR-TIMEZONE:Europe/Berlin
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
